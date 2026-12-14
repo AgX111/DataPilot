@@ -6,9 +6,9 @@ from langchain_google_genai import ChatGoogleGenerativeAI
 load_dotenv()
 
 LEVEL_CONFIGS: dict[str, dict[str, Any]] = {
-    "low": {"model": "gemini-3.5-flash-lite", "max_output_tokens": 1024},
-    "medium": {"model": "gemini-3.5-flash-lite", "max_output_tokens": 3072},
-    "high": {"model": "gemini-3.5-flash-lite"},
+    "low": {"model": "gemini-3.5-flash-lite", "reasoning_effort": "minimal", "max_output_tokens": 1024},
+    "medium": {"model": "gemini-3.5-flash-lite", "reasoning_effort": "low", "max_output_tokens": 3072},
+    "high": {"model": "gemini-3.5-flash-lite", "reasoning_effort": "medium"},
 }
 
 
