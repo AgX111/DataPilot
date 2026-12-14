@@ -2,6 +2,7 @@ Readme created for first commit of Data Pilot AI Agent.
 
 Project Structure:
 
+```
 Data_Agent/
 ├── agents/                          # Agent implementations
 │   ├── __init__.py
@@ -32,7 +33,7 @@ Data_Agent/
 ├── feed_db.py                       # Database initialization script
 ├── pyproject.toml                   # Project metadata and dependencies
 └── README.md                         # This file
-
+```
 
 
 ![alt text](image.png)
